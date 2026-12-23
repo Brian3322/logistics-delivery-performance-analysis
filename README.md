@@ -7,7 +7,7 @@ The project covers data cleaning, KPI calculations, PivotTable analysis, interac
 ## Dashboard Preview
 
 <p align="center">
-  <img src="analysis%20and%20dashboard/Logistics%20project%20Dashboard.jpg"
+  <img src="Logistics project Dashboard.jpg"
        width="100%"
        alt="Logistics Performance Dashboard">
 </p>

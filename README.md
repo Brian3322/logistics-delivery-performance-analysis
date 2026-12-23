@@ -6,11 +6,7 @@ The project covers data cleaning, KPI calculations, PivotTable analysis, interac
 
 ## Dashboard Preview
 
-<p align="center">
-  <img src="Logistics project Dashboard.jpg"
-       width="100%"
-       alt="Logistics Performance Dashboard">
-</p>
+![Logistics Performance Dashboard](analysis%20and%20dashboard/Logistics%20project%20Dashboard.jpg)
 ## Project Overview
 
 The objective of this project is to analyze logistics operations across multiple delivery partners, regions, delivery modes, vehicle types, and weather conditions.
